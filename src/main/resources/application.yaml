@@ -1,9 +1,9 @@
 spring:
-#  security:
-#    oauth2:
-#      resourceserver:
-#        jwt:
-#          issuer-uri: https://cognito-idp.eu-north-1.amazonaws.com/eu-north-1_BgCzg7RLa
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: https://cognito-idp.eu-north-1.amazonaws.com/eu-north-1_BgCzg7RLa
   datasource:
     #url: jdbc:postgresql://springboot-rds-db-healthcare.c4vcw4ke2ipj.us-east-1.rds.amazonaws.com:5432/healthcaredb
     url: jdbc:postgresql://postgres.c4vcw4ke2ipj.us-east-1.rds.amazonaws.com:5432/postgres
@@ -14,13 +14,9 @@ spring:
       ddl-auto: update
     show-sql: true
     database-platform: org.hibernate.dialect.PostgreSQLDialect
-server:
-  port: 8080
 logging:
   level:
     com.example: DEBUG
     org.springframework.web: DEBUG
     org.springframework.security: TRACE
     org.hibernate: ERROR
-
-
